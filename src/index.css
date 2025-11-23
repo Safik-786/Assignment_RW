@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+
+.thin-scrollbar::-webkit-scrollbar{
+  height: 3px;
+  width: 3px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb{
+  background: linear-gradient(to right , rgb(237, 237, 237), rgb(239, 239, 240)) ;
+  /* transition: all 2s; */
+  border-radius: 4px;
+}
